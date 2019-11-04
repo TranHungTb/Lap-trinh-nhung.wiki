@@ -1,6 +1,5 @@
 # Bài viết hướng dẫn làm móc khóa led trái tim với attiny 13
 - Bạn có thể làm móc khóa, hay 1 bảng led trái tim to hơn hoặc thay thế led nháy theo ý bạn muốn
-
 # Thiết bị sử dụng
 - 1 Chip Attyny 13
 - 1 74595
@@ -388,6 +387,8 @@ void huychDen(char direction, char coChayLen) {
 //for( i = 0 ; i < n ; i++ ) 
 //{ printf("%d\n", rand() % 50); } return(0); }`
 
+- File code: [Tải code](https://github.com/TranHungTb/linhtinh/blob/master/ledtraitimatty13/traitim.c)
+- File hex  : [Tải hex](https://github.com/TranHungTb/linhtinh/blob/master/ledtraitimatty13/traitim.hex)
 ## Mạch mô phỏng
 ![Sơ đồ mô phỏng](https://raw.githubusercontent.com/TranHungTb/linhtinh/master/ledtraitimatty13/machledtraitimbe.png)
 ## Mạch in
