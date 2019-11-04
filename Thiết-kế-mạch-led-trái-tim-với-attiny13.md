@@ -271,27 +271,47 @@ void sang(char loai) {
     }
 }
 // so 4 : ko dùng
+
 void nhapNhayTatCa() {
+
     char i = 0;
+
     while(i<8){
+
         addOneMulti(8);
+
         delay_ms(250);
+
         addZeroMulti(8);
+
         delay_ms(250);    
+
         ++i;
+
     }
 }
 
+
 // so 5
+
 void chayMotCaiMotXepHinh(char direction) {
+
     char i = 0;
+
     for (;i<8;++i) {  
+
         char i2 = 0;
+
         for (i2 = 0;i2<8-i;++i2) {
+
             if (i2>0) {
+
                 if (direction == 1) {
+
                     den[i2-1] = 0;
+
                 } else {
+
                     den[7 - (i2-1)] = 0;                    
                 }
                 
@@ -312,31 +332,57 @@ void chayMotCaiMotXepHinh(char direction) {
 // so 6
 
 void huychDen(char direction, char coChayLen) {
+
     char i = 7;    
+
     for (;i>0;i--) {  
+
         char i2 = 0;
+
         for (i2 = 0;i2<10-i;i2++) {
+
             if (i2>0) {
+
                  if (direction == 1) {
+
                     den[i2-1] = 0;
+
                 } else {
-                    den[7 - (i2-1)] = 0;                    
+
+                    den[7 - (i2-1)] = 0;           
+         
                 }
+
             }
+
             if (direction == 1) {
+
                 den[i2] = 1;
+
             } else {
+
                 den[7 - i2] = 1;
+
             }
+
             hienThiDen();
+
             delay_ms(250);
+
         }                
+
         if (coChayLen == 1) {
+
             chayThatNhanhTuCuHuynh(7 - i, direction);
+
         }
+
         //delay_ms(250);
+
     } 
+
 }
+
 //srand((unsigned) time(&t)); 
 ///* in 5 so ngau nhien trong day tu 0 toi 49 */ 
 //for( i = 0 ; i < n ; i++ ) 
