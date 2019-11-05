@@ -15,19 +15,6 @@
 ## Code
 
 /*****************************************************
-This program was produced by the
-CodeWizardAVR V2.05.0 Professional
-Automatic Program Generator
-© Copyright 1998-2010 Pavel Haiduc, HP InfoTech s.r.l.
-http://www.hpinfotech.com
-
-Project : 
-Version : 
-Date    : 10/5/2019
-Author  : NeVaDa
-Company : 
-Comments: 
-
 
 Chip type               : ATtiny13A
 AVR Core Clock frequency: 9.600000 MHz
