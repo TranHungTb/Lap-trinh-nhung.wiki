@@ -9,6 +9,7 @@
 - 1 trở smd 10k
 - 16 trở smd 220R
 - Các công cụ hỗ trợ làm mạch khác
+`<iframe width="560" height="315" src="https://www.youtube.com/embed/yn028QF2FPs" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`
 
 # Bắt đầu làm
 ## Code
