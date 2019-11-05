@@ -14,38 +14,38 @@
 # Bắt đầu làm
 ## Code
 
+/*****************************************************
+This program was produced by the
+CodeWizardAVR V2.05.0 Professional
+Automatic Program Generator
+© Copyright 1998-2010 Pavel Haiduc, HP InfoTech s.r.l.
+http://www.hpinfotech.com
+
+Project : 
+Version : 
+Date    : 10/5/2019
+Author  : NeVaDa
+Company : 
+Comments: 
+
+
 Chip type               : ATtiny13A
-
 AVR Core Clock frequency: 9.600000 MHz
-
 Memory model            : Tiny
-
 External RAM size       : 0
-
 Data Stack size         : 16
-
 *****************************************************/
-
 #include <stdlib.h>
-
 #include <tiny13a.h>
-
 #include <delay.h>
 
 
-
 void sang(char loai);
-
 void nhapNhayTatCa();
-
 void chayMotCaiMotXepHinh(char direction);
-
 void huychDen(char direction, char coChayLen);
-
-
 void addOne();
 
-void sang(char loai);
 
 void addOne() {
      PORTB = 7;
@@ -53,15 +53,12 @@ void addOne() {
 }
 
 void addZero();
-
 void addZero() {
-
      PORTB = 6;
      PORTB = 0;
 }
 
 void addOneMulti(char time) {
-
     time++;
     while (time --) {
         addOne();
@@ -69,7 +66,6 @@ void addOneMulti(char time) {
 }
 
 void addZeroMulti(char time) {
-
     time++;
     while (time --) {
            addZero();
@@ -77,132 +73,7 @@ void addZeroMulti(char time) {
 }
 
 
-//
-//  Hien thi 8 den tu mang truyen vao  ..can delay
 
-char den[8] = {0,0,0,0, 0,0,0,0};
-
-void hienThiDen() {
-
-    char i = 0;
-
-    for (i=0; i<9; i++) {
-
-        if (den[i] == 1) {
-
-            addOne();
-
-        } else {
-
-            addZero();
-
-        }
-    }
-}
-
-void chayVaoGiuaXepHinh() {
-
-    char i = 0;
-
-    for (;i<8;i++) {  
-
-        char i2 = 0;
-
-        for (i2 = 0;i2<4-i;i2++) {
-
-            if (i2>0) {
-
-                den[i2-1] = 0;
-
-                den[7-i2+1]= 0;
-
-            }
-
-            den[7-i2] = 1;
-
-            den[i2] = 1;
-
-            hienThiDen();
-
-            delay_ms(250);
-
-        }
-
-        delay_ms(250);
-
-    } 
-}
-
-void chayThatNhanhTuCuHuynh(char viTriHuych, char direction) {
-
-    char i = viTriHuych;
-
-    for (; i<8; i ++) {
-
-        if (i>0) {
-
-            if (direction == 1) {
-
-                den[i-1] = 0;
-
-            } else {
-
-                den[7 - (i-1)] = 0;                    
-            }
-                
-        }
-        if (direction == 1) {
-            den[i] = 1;
-        } else {
-            den[7 - i] = 1;
-        } 
-        hienThiDen();
-        delay_ms(250);
-    }              
-    
-    for (i = 7; i >= viTriHuych + 1; i --) {
-        if (i<7) {
-            if (direction == 1) {
-                den[i+1] = 0;
-            } else {
-                den[7 - (i+1)] = 0;                    
-            }
-                
-        }
-        if (direction == 1) {
-            den[i] = 1;
-        } else {
-            den[7 - i] = 1;
-        } 
-        hienThiDen();
-        delay_ms(400);
-    }
-}
-// không dùng
-void chayVaoGiua(char time) {
-    while (--time) {
-       char i = 0;
-       for (;i<4;i++) {
-            if (i>0) {
-                den[i-1] = 0;
-                den[7-i+1]= 0;
-            }
-            den[7-i] = 1;
-            den[i] = 1;
-            hienThiDen();
-            delay_ms(250);
-            if (i == 3) {
-                den[3] = 0;
-                den[4] = 0;
-                hienThiDen();
-                delay_ms(250);
-            }
-        }
-    }
-}
-
-
-void sang(char loai);
 
 void main(void)
 {
@@ -215,6 +86,7 @@ CLKPR=0x80;CLKPR=0x00;
 PORTB=0x30;DDRB=0x07;TCCR0A=0x00;TCCR0B=0x00;TCNT0=0x00;OCR0A=0x00;OCR0B=0x00;GIMSK=0x00;MCUCR=0x00;
 TIMSK0=0x00;ACSR=0x80;ADCSRB=0x00;DIDR0=0x00;ADCSRA=0x00;
  
+
 while (1)
 {
       if(PINB.4==0) {
@@ -271,48 +143,18 @@ void sang(char loai) {
         i++;
     }
 }
-// so 4 : ko dùng
-
-void nhapNhayTatCa() {
-
-    char i = 0;
-
-    while(i<8){
-
-        addOneMulti(8);
-
-        delay_ms(250);
-
-        addZeroMulti(8);
-
-        delay_ms(250);    
-
-        ++i;
-
-    }
-}
 
 
-// so 5
-
+// so 2
 void chayMotCaiMotXepHinh(char direction) {
-
     char i = 0;
-
     for (;i<8;++i) {  
-
         char i2 = 0;
-
         for (i2 = 0;i2<8-i;++i2) {
-
             if (i2>0) {
-
                 if (direction == 1) {
-
                     den[i2-1] = 0;
-
                 } else {
-
                     den[7 - (i2-1)] = 0;                    
                 }
                 
@@ -330,58 +172,141 @@ void chayMotCaiMotXepHinh(char direction) {
     }    
 }
 
-// so 6
+// so 3
 
 void huychDen(char direction, char coChayLen) {
-
     char i = 7;    
-
     for (;i>0;i--) {  
-
         char i2 = 0;
-
         for (i2 = 0;i2<10-i;i2++) {
-
             if (i2>0) {
-
                  if (direction == 1) {
-
                     den[i2-1] = 0;
-
                 } else {
-
-                    den[7 - (i2-1)] = 0;           
-         
+                    den[7 - (i2-1)] = 0;                    
                 }
-
             }
-
             if (direction == 1) {
-
                 den[i2] = 1;
-
             } else {
-
                 den[7 - i2] = 1;
-
             }
-
             hienThiDen();
-
             delay_ms(250);
-
         }                
-
         if (coChayLen == 1) {
-
             chayThatNhanhTuCuHuynh(7 - i, direction);
-
         }
-
         //delay_ms(250);
-
     } 
+}
 
+// so 4
+//  Hien thi 8 den tu mang truyen vao  ..can delay
+char den[8] = {0,0,0,0, 0,0,0,0};
+void hienThiDen() {
+    char i = 0;
+    for (i=0; i<9; i++) {
+        if (den[i] == 1) {
+            addOne();
+        } else {
+            addZero();
+        }
+    }
+}
+
+//so 5
+void chayVaoGiuaXepHinh() {
+    char i = 0;
+    for (;i<8;i++) {  
+        char i2 = 0;
+        for (i2 = 0;i2<4-i;i2++) {
+            if (i2>0) {
+                den[i2-1] = 0;
+                den[7-i2+1]= 0;
+            }
+            den[7-i2] = 1;
+            den[i2] = 1;
+            hienThiDen();
+            delay_ms(250);
+        }
+        delay_ms(250);
+    } 
+}
+
+//so 6
+void chayThatNhanhTuCuHuynh(char viTriHuych, char direction) {
+    char i = viTriHuych;
+    for (; i<8; i ++) {
+        if (i>0) {
+            if (direction == 1) {
+                den[i-1] = 0;
+            } else {
+                den[7 - (i-1)] = 0;                    
+            }
+                
+        }
+        if (direction == 1) {
+            den[i] = 1;
+        } else {
+            den[7 - i] = 1;
+        } 
+        hienThiDen();
+        delay_ms(250);
+    }              
+    
+    for (i = 7; i >= viTriHuych + 1; i --) {
+        if (i<7) {
+            if (direction == 1) {
+                den[i+1] = 0;
+            } else {
+                den[7 - (i+1)] = 0;                    
+            }
+                
+        }
+        if (direction == 1) {
+            den[i] = 1;
+        } else {
+            den[7 - i] = 1;
+        } 
+        hienThiDen();
+        delay_ms(400);
+    }
+}
+// so 7 không dùng do không du bo nho
+void chayVaoGiua(char time) {
+    while (--time) {
+       char i = 0;
+       for (;i<4;i++) {
+            if (i>0) {
+                den[i-1] = 0;
+                den[7-i+1]= 0;
+            }
+            den[7-i] = 1;
+            den[i] = 1;
+            hienThiDen();
+            delay_ms(250);
+            if (i == 3) {
+                den[3] = 0;
+                den[4] = 0;
+                hienThiDen();
+                delay_ms(250);
+            }
+        }
+    }
+}
+
+
+// so 8 : ko dùng do không du bo nho
+void nhapNhayTatCa() {
+    char i = 0;
+    while(i<8){
+        addOneMulti(8);
+        delay_ms(250);
+        addZeroMulti(8);
+        delay_ms(250);    
+        ++i;
+    }
 }
 
 
@@ -391,12 +316,17 @@ void huychDen(char direction, char coChayLen) {
 ## Mạch mô phỏng
 ![Sơ đồ mô phỏng](https://github.com/TranHungTb/Lap-trinh-nhung/blob/master/ledtraitimatty13/machledtraitimbe.png)
 ## Mạch in
+
 ![mạch in](https://github.com/TranHungTb/Lap-trinh-nhung/blob/master/ledtraitimatty13/machin.png)
-[Tải file mạch in tại đây!](https://github.com/TranHungTb/Lap-trinh-nhung/blob/master/ledtraitimatty13/traitimbe.pdf)
+
+-Tải file mạch in: [Tại đây!](https://github.com/TranHungTb/Lap-trinh-nhung/blob/master/ledtraitimatty13/traitimbe.pdf)
+
 # Sản phẩm
 - Sau khi hoàn thành mạch và đã chạy thì ta đổ 1 lớp keo epoxy resin lên cho mạch bằng phẳng vs mấy con chip bị nhô lên ý.
 - Tiếp theo ta in ảnh màu và dán lên đó rồi đổ thêm một lớp keo epoxy resin nữa để cho ảnh bóng đẹp và chống nước.
 - Cuối cùng là thành quả:
+
+
 ![ảnh](https://github.com/TranHungTb/Lap-trinh-nhung/blob/master/ledtraitimatty13/mockhoatraitim.jpg)
 
 ![Video](https://github.com/TranHungTb/Lap-trinh-nhung/blob/master/ledtraitimatty13/mockhoatraitim.gif)
