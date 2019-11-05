@@ -386,17 +386,17 @@ void huychDen(char direction, char coChayLen) {
 
 
 
-- File code: [Tải code](https://github.com/TranHungTb/linhtinh/blob/master/ledtraitimatty13/traitim.c)
-- File hex  : [Tải hex](https://github.com/TranHungTb/linhtinh/blob/master/ledtraitimatty13/traitim.hex)
+- File code: [Tải code](https://github.com/TranHungTb/Lap-trinh-nhung/blob/master/ledtraitimatty13/traitim.c)
+- File hex  : [Tải hex](https://github.com/TranHungTb/Lap-trinh-nhung/blob/master/ledtraitimatty13/traitim.hex)
 ## Mạch mô phỏng
-![Sơ đồ mô phỏng](https://raw.githubusercontent.com/TranHungTb/linhtinh/master/ledtraitimatty13/machledtraitimbe.png)
+![Sơ đồ mô phỏng](https://github.com/TranHungTb/Lap-trinh-nhung/blob/master/ledtraitimatty13/machledtraitimbe.png)
 ## Mạch in
-![mạch in](https://github.com/TranHungTb/linhtinh/raw/master/ledtraitimatty13/machin.png)
-[Tải file mạch in tại đây!](https://github.com/TranHungTb/linhtinh/blob/master/ledtraitimatty13/traitimbe.pdf)
+![mạch in](https://github.com/TranHungTb/Lap-trinh-nhung/blob/master/ledtraitimatty13/machin.png)
+[Tải file mạch in tại đây!](https://github.com/TranHungTb/Lap-trinh-nhung/blob/master/ledtraitimatty13/traitimbe.pdf)
 # Sản phẩm
 - Sau khi hoàn thành mạch và đã chạy thì ta đổ 1 lớp keo epoxy resin lên cho mạch bằng phẳng vs mấy con chip bị nhô lên ý.
 - Tiếp theo ta in ảnh màu và dán lên đó rồi đổ thêm một lớp keo epoxy resin nữa để cho ảnh bóng đẹp và chống nước.
 - Cuối cùng là thành quả:
-![ảnh](https://github.com/TranHungTb/linhtinh/blob/master/ledtraitimatty13/mockhoatraitim.jpg)
+![ảnh](https://github.com/TranHungTb/Lap-trinh-nhung/blob/master/ledtraitimatty13/mockhoatraitim.jpg)
 
-![Video](https://github.com/TranHungTb/linhtinh/blob/master/ledtraitimatty13/mockhoatraitim.gif)
+![Video](https://github.com/TranHungTb/Lap-trinh-nhung/blob/master/ledtraitimatty13/mockhoatraitim.gif)
