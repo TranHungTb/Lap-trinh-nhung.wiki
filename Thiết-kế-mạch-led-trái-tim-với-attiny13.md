@@ -13,7 +13,8 @@
 
 # Bắt đầu làm
 ## Code
-`Chip type               : ATtiny13A
+
+Chip type               : ATtiny13A
 
 AVR Core Clock frequency: 9.600000 MHz
 
@@ -383,10 +384,7 @@ void huychDen(char direction, char coChayLen) {
 
 }
 
-//srand((unsigned) time(&t)); 
-///* in 5 so ngau nhien trong day tu 0 toi 49 */ 
-//for( i = 0 ; i < n ; i++ ) 
-//{ printf("%d\n", rand() % 50); } return(0); }`
+
 
 - File code: [Tải code](https://github.com/TranHungTb/linhtinh/blob/master/ledtraitimatty13/traitim.c)
 - File hex  : [Tải hex](https://github.com/TranHungTb/linhtinh/blob/master/ledtraitimatty13/traitim.hex)
@@ -396,3 +394,9 @@ void huychDen(char direction, char coChayLen) {
 ![mạch in](https://github.com/TranHungTb/linhtinh/raw/master/ledtraitimatty13/machin.png)
 [Tải file mạch in tại đây!](https://github.com/TranHungTb/linhtinh/blob/master/ledtraitimatty13/traitimbe.pdf)
 # Sản phẩm
+- Sau khi hoàn thành mạch và đã chạy thì ta đổ 1 lớp keo epoxy resin lên cho mạch bằng phẳng vs mấy con chip bị nhô lên ý.
+- Tiếp theo ta in ảnh màu và dán lên đó rồi đổ thêm một lớp keo epoxy resin nữa để cho ảnh bóng đẹp và chống nước.
+- Cuối cùng là thành quả:
+![ảnh](https://github.com/TranHungTb/linhtinh/blob/master/ledtraitimatty13/mockhoatraitim.jpg)
+
+![Video](https://github.com/TranHungTb/linhtinh/blob/master/ledtraitimatty13/mockhoatraitim.gif)
