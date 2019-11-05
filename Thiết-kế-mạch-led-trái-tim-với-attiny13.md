@@ -8,7 +8,9 @@
 - 1 Pin 2032
 - 1 trở smd 10k
 - 16 trở smd 220R
-- Các công cụ hỗ trợ làm mạch khác
+- Keo  epoxy resin(để phủ mạch cho đẹp)
+- Ảnh mong muốn gắn lên móc khóa
+- Các công cụ hỗ trợ làm mạch khác như mỏ hàn, thiếc, phíp đồng......
 
 
 # Bắt đầu làm
