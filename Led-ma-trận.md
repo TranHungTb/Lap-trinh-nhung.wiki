@@ -31,11 +31,13 @@
 
 # Kết quả
 
-- Mô phỏng với bóng led đơn
+- Mô phỏng với bóng led đơn.
+Do phần mềm mô phỏng không chạy theo thời gian thực được nên có độ trễ lớn tạo ra hiện tượng này
 
 ![led ma trận git](https://github.com/TranHungTb/Lap-trinh-nhung/blob/master/led-ma-tran/64ledmatran.gif)
 
 - Mô phỏng với module led matrix 8x8
+Còn đây là module led matrix 8x8 đã được tối ưu hóa hơn nên hiển thị được sát với thời gian thực hơn, thật hơn.
 
 ![led matrix 8x8](https://github.com/TranHungTb/Lap-trinh-nhung/blob/master/led-ma-tran/ledmatrix8x8.gif)
 
