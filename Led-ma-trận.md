@@ -11,21 +11,22 @@
 
 - Tiếp theo đó chúng ta viết 1 chương trình lặp chạy từ 0-7 để lấy và xuất dữ liệu trong các mảng
 
-**	 for(i=0;i<8;i++)**
 
-	 **{**
+**for(i=0;i<8;i++)**
 
-     **PORTD = 0xFF; //tat toan bo LED**
+**{**
 
-	 **PORTB = maled[i];  //xuat ma led dong i**
+**PORTD = 0xFF; //tat toan bo LED**
 
-	 **PORTD = maquet[i]; //bat sang dong i**
+**PORTB = maled[i];  //xuat ma led dong i**
 
-	 **delay_ms(1);**
+**PORTD = maquet[i]; //bat sang dong i**
 
-	 **//---------Hien thi xong dong thu 1--------//**
+**delay_ms(1);**
 
-	  **}**
+**//---------Hien thi xong dong thu 1--------//**
+
+**}**
 
 - Code đầy đủ: [Tại đây!](https://github.com/TranHungTb/Lap-trinh-nhung/blob/master/led-ma-tran/matranphim.c)
 
