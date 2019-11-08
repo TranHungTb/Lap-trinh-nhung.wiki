@@ -300,6 +300,7 @@ void nhapNhayTatCa() {
 
 
 
+- Tuy code có viết 8 hiệu ứng nhưng do vấn đề về bộ nhớ nên chỉ sử dụng có 6 hiệu ứng, bạn nào muốn hiệu ứng nào có thể thay đổi theo ý thích.
 - File code: [Tải code](https://github.com/TranHungTb/Lap-trinh-nhung/blob/master/ledtraitimatty13/traitim.c)
 - File hex  : [Tải hex](https://github.com/TranHungTb/Lap-trinh-nhung/blob/master/ledtraitimatty13/traitim.hex)
 ## Mạch mô phỏng
