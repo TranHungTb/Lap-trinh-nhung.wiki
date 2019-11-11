@@ -2,6 +2,17 @@
 
 - Để hiển thị trên led 7SEG-x4 thì ta sẽ sử dụng phương pháp quét tương tự như quét led [Quét led](https://github.com/TranHungTb/Lap-trinh-nhung/wiki/Led-ma-tr%E1%BA%ADn-8x8). Nếu ta dùng phương pháp như quét led thì khi sử dụng các việc khác nó sẽ ảnh hưởng đến việc hiển thị. Vậy nên ta sẽ dùng timer để cho việc hiển thị led không ảnh hưởng đến các việc khác. 
 
+## Giới thiệu vể leg 7SEG-x4
+### Hình mô tả
+![led](https://github.com/TranHungTb/Lap-trinh-nhung/blob/master/led7seg/7seg-x4.png)
+### Sơ đồ chân
+![sodo](https://github.com/TranHungTb/Lap-trinh-nhung/blob/master/led7seg/Sodochan.png)
+
+- Đây là sơ đồ ví dụ còn có thể led 7SEG-x4 của bạn sẽ khác nên bạn hãy tìm hiểu kĩ module của mình. Hãy tìm datasheet + tên mã, nếu không có hãy dò thử bằng cách dùng nguồn 2v để tìm kiếm và ghi lại các chân a,b,c,d,e,f,g,dp,d1,d2,d3,d4. 
+-Phương pháp: 
+ Dò sao cho có 1 thanh sáng, giữ 1 thanh còn 1 dây thì quét đi các chân khác nếu nó thay đổi vị trí thanh thì chân giữ là chân dx, còn không chân giữ sẽ là chân a,b, c, d, e, f, g, dp tương ứng với vị trí của đèn.
+
+
 ## Sơ đồ mạch
 
 ![mạch](https://github.com/TranHungTb/Lap-trinh-nhung/blob/master/led7seg/mach.png)
@@ -29,7 +40,7 @@ OCR0=0x00;
 
 **#define DK4         PORTC.6**
 
-- Khai báo mã số từ 0-9 trên led 7 thanh
+- Khai báo mã số từ 0-9 trên led 7 thanh dịch từ bin sang hex
 
 **unsigned char number[10] =  {0xC0, 0xF9, 0xA4, 0xB0, 0x99, 0x92, 0x82, 0xF8, 0x80, 0x90};**
 
