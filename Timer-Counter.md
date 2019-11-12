@@ -33,8 +33,11 @@
 - Còn trong vòng lặp 
 
 **if(dem >=500){**   
+
 **PORTB = ~PORTB;** // đảo trạng thái PORTB
+
 **dem=0;**         // Set lại đếm =0
+
 **}**
 
 ## Kết quả nháy
