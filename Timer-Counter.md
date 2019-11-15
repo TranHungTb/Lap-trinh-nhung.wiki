@@ -39,7 +39,7 @@
 **dem=0;**         // Set lại đếm =0
 
 **}**
-
+- Code đầy đủ: [Tại đây!](https://github.com/TranHungTb/Lap-trinh-nhung/blob/master/Timer-Counter/timer0.c)
 ## Kết quả nháy
 
 ![Nhayled](https://github.com/TranHungTb/Lap-trinh-nhung/blob/master/Timer-Counter/nhayled.gif)
