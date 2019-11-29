@@ -1,5 +1,5 @@
 # Thiết kế mạch
-![mạch](https://github.com/TranHungTb/Lap-trinh-nhung/blob/master/led-ma-tran/ledmatran64.jpg)
+![mạch](https://github.com/TranHungTb/Lap-trinh-nhung/blob/master/AVR/led-ma-tran/ledmatran64.jpg?raw=true)
 # Code
 ## Hiển thị chữ
 - Ở đây 8 chân dương của led mình nối vào PORTB, 8 chân âm là PORTD của atmega8.
